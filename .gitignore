@@ -1,0 +1,17 @@
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/errored.tfstate
+
+# Local variable files (may contain secrets)
+**/*.tfvars
+!**/*.tfvars.example
+
+# Keys and secrets
+*.pem
+.env
+.env.*
+
+# OS
+.DS_Store
