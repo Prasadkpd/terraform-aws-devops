@@ -1,0 +1,8 @@
+aws_region          = "us-east-1"
+organization_name   = "devops-demo"
+state_bucket_name   = "devops-terraform-state-pl" # must be globally unique
+state_lock_table_name = "devops-terraform-state-lock"
+
+enable_kms_encryption           = true
+enable_point_in_time_recovery   = true
+state_retention_days            = 90

@@ -1,0 +1,12 @@
+aws_region    = "us-east-1"
+aws_profile   = "default"
+project_name  = "ec2-demo"
+environment   = "dev"
+instance_type = "t2.micro"
+
+# Restrict SSH to your public IP (recommended)
+# ssh_allowed_cidr = "203.0.113.10/32"
+
+# additional_tags = {
+#   Owner = "platform-team"
+# }

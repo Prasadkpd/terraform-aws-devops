@@ -1,0 +1,9 @@
+# Shared platform backend — apply bootstrap/remote-state once at repo root
+bucket         = "devops-terraform-state-pl"
+key            = "ec2/dev/terraform.tfstate"
+region         = "us-east-1"
+dynamodb_table = "devops-terraform-state-lock"
+encrypt        = true
+
+# Uncomment when using KMS (see bootstrap/remote-state output kms_key_arn)
+# kms_key_id = "arn:aws:kms:us-east-1:ACCOUNT_ID:key/KEY_ID"

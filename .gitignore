@@ -8,10 +8,21 @@
 **/*.tfvars
 !**/*.tfvars.example
 
+# Backend config (may contain account-specific ARNs)
+**/backend.hcl
+!**/backend.hcl.example
+config/backend.hcl
+
 # Keys and secrets
 *.pem
 .env
 .env.*
 
+# Terraform crash logs
+**/crash.log
+**/crash.*.log
+**/.terraform.tfstate.lock.info
+
 # OS
 .DS_Store
+**/.DS_Store

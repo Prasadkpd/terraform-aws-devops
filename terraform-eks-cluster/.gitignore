@@ -1,5 +1,0 @@
-.terraform/
-*.tfstate
-*.tfstate.*
-errored.tfstate
-*.pem

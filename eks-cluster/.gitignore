@@ -1,0 +1,7 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+errored.tfstate
+*.pem
+environments/**/backend.hcl
+environments/**/terraform.tfvars
