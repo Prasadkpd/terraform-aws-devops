@@ -444,6 +444,7 @@ S3 bucket names are global. Pick a unique `state_bucket_name` in `bootstrap/remo
 | Document | Contents |
 |----------|----------|
 | [README.md](./README.md) | Quick start and project index |
+| [LEARNING_PLAN.md](./LEARNING_PLAN.md) | Phased roadmap for new AWS/Terraform projects in this repo |
 | [config/STATE.md](./config/STATE.md) | State key conventions |
 | [bootstrap/remote-state/README.md](./bootstrap/remote-state/README.md) | Platform bootstrap and IAM |
 | [ec2-instance/README.md](./ec2-instance/README.md) | EC2-specific deploy and config |

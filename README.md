@@ -2,7 +2,8 @@
 
 Terraform projects for AWS infrastructure with a **shared remote state backend** for multi-project management.
 
-**New to the repo?** Start with the [Developer guide](./DEVELOPER_GUIDE.md).
+**New to the repo?** Start with the [Developer guide](./DEVELOPER_GUIDE.md).  
+**Building more projects?** Follow the [Learning plan](./LEARNING_PLAN.md) (phased AWS + Terraform path).
 
 ## Projects
 
